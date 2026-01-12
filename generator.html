@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prompt Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>Prompt Enhancing</h2>
+  <div>
+    <a href="index.html">Enhance</a>
+    <a href="generator.html">Generate</a>
+    <a href="history.html">History</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Generate Prompt from Keywords</h1>
+
+  <textarea id="keywords" placeholder="Enter keywords or idea..."></textarea>
+
+  <select id="genType">
+    <option>AI Chat</option>
+    <option>AI Image</option>
+    <option>AI Video</option>
+    <option>AI Coding</option>
+  </select>
+
+  <button onclick="generatePrompt()">Generate Prompt</button>
+
+  <textarea id="generatedPrompt" placeholder="Generated prompt will appear here..."></textarea>
+
+  <button onclick="copyGenerated()">Copy</button>
+</div>
+
+<script src="generator.js"></script>
+</body>
+</html>

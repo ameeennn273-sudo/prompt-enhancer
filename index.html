@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prompt Enhancing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="particles">
+  <span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<nav>
+
+<!-- PAGE WRAPPER FOR PAGE LOAD ANIMATION -->
+<div class="page">
+  <div class="container">
+
+    <h1>Enhance Any Prompt</h1>
+
+    <!-- INPUT PROMPT -->
+    <div class="card">
+      <textarea
+        id="rawPrompt"
+        placeholder="Write your raw prompt here..."
+      ></textarea>
+    </div>
+
+    <!-- OPTIONS -->
+    <div class="card options">
+      <select id="promptType">
+        <option>AI Chat</option>
+        <option>AI Image</option>
+        <option>AI Video</option>
+        <option>AI Coding</option>
+      </select>
+
+      <select id="tone">
+        <option>Professional</option>
+        <option>Casual</option>
+        <option>Expert</option>
+        <option>Creative</option>
+      </select>
+
+      <select id="length">
+        <option>Short</option>
+        <option>Medium</option>
+        <option>Long</option>
+      </select>
+    </div>
+
+
+ 
+   <!<!-- ACTION BUTTONS -->
+   <!-- MAIN ENHANCE BUTTON -->
+<div class="card enhance-card">
+  <button class="enhance-btn" onclick="enhancePrompt()">
+    Enhance Prompt
+  </button>
+</div>
+<div class="card options">
+  <button onclick="copyPrompt()">Copy</button>
+  <button onclick="saveHistory()">Save</button>
+  <button onclick="clearAll()">Clear</button>
+  <button onclick="resetOptions()">Reset</button>
+  <button onclick="loadExample()">Example</button>
+</div>
+
+    <!-- OUTPUT PROMPT -->
+    <div class="card">
+      <textarea
+        id="finalPrompt"
+        placeholder="Enhanced prompt appears here..."
+        readonly
+      ></textarea>
+    </div>
+
+    <!-- ACTION BUTTONS -->
+    <div class="card options">
+      <button onclick="copyPrompt()">Copy</button>
+      <button onclick="saveHistory()">Save</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
